@@ -142,6 +142,6 @@ Converts the numeric string into number.
 # String.Upper
 Returns a uppercase string.
 
-`result_string = String.Lower("Cañón")`
+`result_string = String.Upper("Cañón")`
 
 * The result in this case will be "CAÑÓN".
