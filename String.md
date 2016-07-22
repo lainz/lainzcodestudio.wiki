@@ -93,7 +93,7 @@ Parameters: String, NumberOfChars
 result_string = String.Left("Hello World", 4)
 ```
 
-* The result in this case will be "Hello"
+* The result in this case will be "Hello".
 
 # String.Length
 Get the number of characters in a string.
