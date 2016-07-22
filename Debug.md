@@ -18,7 +18,7 @@ Saves the debug window content to a text file.
 Parameters: Filename, Overwrite
 
 ```lua
-Debug.SendToFile("C:\\temp\\debug.txt", True)
+Debug.SendToFile("C:\\temp\\debug.txt", true)
 ```
 
 #Debug.ShowWindow
@@ -26,8 +26,8 @@ Shows or hides the debug window.
 
 ```lua
 -- show the window
-Debug.ShowWindow(True)
+Debug.ShowWindow(true)
 
 -- hide the window
-Debug.ShowWindow(False)
+Debug.ShowWindow(false)
 ```
