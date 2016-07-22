@@ -42,7 +42,7 @@ isbigger = String.CompareFileVersions("1.0.0.0","2.0.0.0")
 Case-insensitive comparison between tho strings.
 
 ```lua
-isbigger = String.Compare("CAÑÓN","cañón")
+isbigger = String.CompareNoCase("CAÑÓN","cañón")
 ```
 
 * -1: The first string is smaller.
