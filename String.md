@@ -1,21 +1,27 @@
 # String.Asc
 Returns the Unicode code of a character (in decimal format).
 
-`code = String.Asc("ñ")`
+```lua
+code = String.Asc("ñ")
+```
 
 * In this case will return 241.
 
 # String.Char
 Returns the character value of a specific Unicode code (in decimal format).
 
-`character = String.Char(241)`
+```lua
+character = String.Char(241)
+```
 
 * In this case will return "ñ".
 
 # String.Compare
 Case-sensitive comparison between two strings.
 
-`isbigger = String.Compare("Cañón","El Gran")`
+```lua
+isbigger = String.Compare("Cañón","El Gran")
+```
 
 * -1: The first string is smaller.
 * 0: Both strings are equal.
@@ -24,7 +30,9 @@ Case-sensitive comparison between two strings.
 # String.CompareFileVersions
 Compares two file version strings.
 
-`isbigger = String.CompareFileVersions("1.0.0.0","2.0.0.0")`
+```lua
+isbigger = String.CompareFileVersions("1.0.0.0","2.0.0.0")
+```
 
 * -1: The first version is smaller.
 * 0: Both versions are equal.
@@ -33,7 +41,9 @@ Compares two file version strings.
 # String.CompareNoCase
 Case-insensitive comparison between tho strings.
 
-`isbigger = String.Compare("CAÑÓN","cañón")`
+```lua
+isbigger = String.Compare("CAÑÓN","cañón")
+```
 
 * -1: The first string is smaller.
 * 0: Both strings are equal.
@@ -42,7 +52,9 @@ Case-insensitive comparison between tho strings.
 # String.Concat
 Joins two strings together and return as new string.
 
-`result_string = String.Concat("One","Two")`
+```lua
+result_string = String.Concat("One","Two")
+```
 
 * In this case will return "OneTwo".
 
@@ -51,14 +63,18 @@ Finds a sub-string.
 
 Parameters: SearchString, Pattern, StartAt, CaseSensitive
 
-`result_number = String.Find("Lorem Ipsum", "sum", 1, false)`
+```lua
+result_number = String.Find("Lorem Ipsum", "sum", 1, false)
+```
 
 # String.GetFormattedSize
 Formats a number of bytes and converts it to bytes, KB, MB, GB or TB.
 
 Parameters: SizeInBytes, Format
 
-`result_string = String.GetFormattedSize(2048, 1)`
+```lua
+result_string = String.GetFormattedSize(2048, 1)
+```
 
 Format:
 * 1: Automatic
@@ -73,21 +89,27 @@ Copy left n characters into a new string.
 
 Parameters: String, NumberOfChars
 
-`result_string = String.Left("Hello World", 4)`
+```lua
+result_string = String.Left("Hello World", 4)
+```
 
 * The result in this case will be "Hello"
 
 # String.Length
 Get the number of characters in a string.
 
-`result_number = String.Length("Cañón")`
+```lua
+result_number = String.Length("Cañón")
+```
 
 * The result in this case will be 5.
 
 # String.Lower
 Returns a lowercase string.
 
-`result_string = String.Lower("Cañón")`
+```lua
+result_string = String.Lower("Cañón")
+```
 
 * The result in this case will be "cañón".
 
@@ -96,14 +118,18 @@ Returns a range of characters from a string.
 
 Parameters: String, Start, NumberOfChars
 
-`result_string = String.Mid("El Gran Cañón", 4, 4)`
+```lua
+result_string = String.Mid("El Gran Cañón", 4, 4)
+```
 
 * The result in this case will be "Gran".
 
 # String.Repeat
 Repeat a string a giver number of times.
 
-`result_string = String.Repeat("10", 2)`
+```lua
+result_string = String.Repeat("10", 2)
+```
 
 * The result in this case will be "1010".
 
@@ -112,7 +138,9 @@ Replaces a pattern with a new one.
 
 Parameters: String, Pattern, ReplaceWith, CaseSensitive
 
-`result_string = String.Replace("El Gran Cañón", "Gran", "Pequeño", true)`
+```lua
+result_string = String.Replace("El Gran Cañón", "Gran", "Pequeño", true)
+```
 
 * The result in this case will be "El Pequeño Cañón".
 
@@ -121,7 +149,9 @@ Finds a sub-string from right to left.
 
 Parameters: String, Pattern, CaseSensitive
 
-`result_number = String.ReverseFind("Repeat Repeat", "Repeat", true)`
+```lua
+result_number = String.ReverseFind("Repeat Repeat", "Repeat", true)
+```
 
 * The result in this case will be 8.
 
@@ -130,18 +160,24 @@ Copy right n characters into a new string.
 
 Parameters: String, NumberOfChars
 
-`result_string = String.Right("Hello World", 5)`
+```lua
+result_string = String.Right("Hello World", 5)
+```
 
 * The result in this case will be "World".
 
 # String.ToNumber
 Converts the numeric string into number.
 
-`result_number = String.ToNumber("100.5")`
+```lua
+result_number = String.ToNumber("100.5")
+```
 
 # String.Upper
 Returns a uppercase string.
 
-`result_string = String.Upper("Cañón")`
+```lua
+result_string = String.Upper("Cañón")
+```
 
 * The result in this case will be "CAÑÓN".
