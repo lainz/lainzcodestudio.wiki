@@ -1,7 +1,7 @@
 # Lainz Code Studio
 Welcome to the Lainz Code Studio wiki!
 
-# Library articles
+# Library Articles
 * [Application](https://github.com/lainz/lainzcodestudio/wiki/Application)
 * [Crypto](https://github.com/lainz/lainzcodestudio/wiki/Crypto)
 * [Debug](https://github.com/lainz/lainzcodestudio/wiki/Debug)
@@ -13,3 +13,7 @@ Welcome to the Lainz Code Studio wiki!
 * [Table](https://github.com/lainz/lainzcodestudio/wiki/Table)
 * [TextFile](https://github.com/lainz/lainzcodestudio/wiki/TextFile)
 * [Zip](https://github.com/lainz/lainzcodestudio/wiki/Zip)
+
+# Lua Books
+* [Programming in Lua (first edition)](https://www.lua.org/pil/contents.html)
+* [Lua 5.3 Reference Manual](https://www.lua.org/manual/5.3/)
