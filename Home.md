@@ -5,6 +5,7 @@ Welcome to the Lainz Code Studio wiki!
 * [Application](https://github.com/lainz/lainzcodestudio/wiki/Application)
 * [Crypto](https://github.com/lainz/lainzcodestudio/wiki/Crypto)
 * [Debug](https://github.com/lainz/lainzcodestudio/wiki/Debug)
+* [Dialog](https://github.com/lainz/lainzcodestudio/wiki/Dialog)
 * [File](https://github.com/lainz/lainzcodestudio/wiki/File)
 * [Folder](https://github.com/lainz/lainzcodestudio/wiki/Folder)
 * [INIFile](https://github.com/lainz/lainzcodestudio/wiki/INIFile)
