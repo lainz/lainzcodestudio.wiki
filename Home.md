@@ -8,6 +8,8 @@ Welcome to the Lainz Code Studio wiki!
 * [Dialog](https://github.com/lainz/lainzcodestudio/wiki/Dialog)
 * [File](https://github.com/lainz/lainzcodestudio/wiki/File)
 * [Folder](https://github.com/lainz/lainzcodestudio/wiki/Folder)
+* [FTPWI](https://github.com/lainz/lainzcodestudio/wiki/FTPWI)
+* [HTTP](https://github.com/lainz/lainzcodestudio/wiki/HTTP)
 * [INIFile](https://github.com/lainz/lainzcodestudio/wiki/INIFile)
 * [Registry](https://github.com/lainz/lainzcodestudio/wiki/Registry)
 * [String](https://github.com/lainz/lainzcodestudio/wiki/String)
